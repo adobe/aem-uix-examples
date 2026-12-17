@@ -1,6 +1,6 @@
 {
-  "name": "cf-editor",
-  "id": "cf-editor",
-  "description": "UI Extension for CF Editor",
+  "name": "universal-editor-eds-page-navigator",
+  "id": "universal-editor-eds-page-navigator",
+  "description": "Preview and live Edge Delivery Services page navigation for Universal Editor",
   "version": "0.0.1"
 }

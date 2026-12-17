@@ -1,9 +1,8 @@
 {
-  "name": "aemadminext",
+  "name": "universal-editor-eds-page-navigator",
   "version": "0.0.1",
   "private": true,
   "dependencies": {
-    "@adobe/aem-cf-editor-ui-ext-tpl": "^2.1.0",
     "@adobe/aio-sdk": "^3.0.0",
     "@adobe/exc-app": "^0.2.21",
     "@adobe/react-spectrum": "^3.4.0",
@@ -38,8 +37,5 @@
     "lint": "eslint --ignore-pattern web-src --no-error-on-unmatched-pattern test src actions",
     "lint:fix": "npm run lint -- --fix"
   },
-  "description": "UI Extension for CF Editor",
-  "aio-app-builder-templates": [
-    "@adobe/aem-cf-editor-ui-ext-tpl"
-  ]
+  "description": "Preview and live Edge Delivery Services page navigation for Universal Editor"
 }
